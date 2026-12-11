@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reaper-dev-newbie.github.io/bantay-cyber/sitemap.xml
