@@ -21,6 +21,16 @@ This document provides a practical evaluation plan for **Specific Objective 4**.
 
 The plan separates **user evaluation** from **technical verification**, so that the security and reliability findings are not based only on participant opinions.
 
+### 1.1 Operational definitions
+
+| Criterion | Operational definition | Primary evidence |
+|---|---|---|
+| **Functionality** | The system performs the specified risk, control, incident, monitoring, awareness, and reporting functions correctly and completely. | Task completion, functional checklist, questionnaire |
+| **Usability** | Target users can understand and operate the interface with minimal assistance, and the layout is clear and readable. | Observed tasks, time/assistance, usability questionnaire |
+| **Security** | The prototype enforces its stated role boundaries, handles input safely, warns before destructive actions, and keeps demo data local. | Security checklist, code review, expert review, questionnaire |
+| **Reliability** | The system behaves consistently, preserves data across reloads, validates input, and recovers from normal error conditions. | Reliability checklist, task observation, questionnaire |
+| **User acceptance** | Target users consider the system useful, appropriate for a small business, and worth using or recommending. | Acceptance questionnaire, short interview |
+
 ---
 
 ## 2. Evaluation questions

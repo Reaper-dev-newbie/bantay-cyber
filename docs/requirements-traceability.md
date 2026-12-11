@@ -68,6 +68,18 @@ These exclusions are stated so that the evaluation does not overstate what the p
 5. **User-context analysis.** The owner, manager, and staff roles were derived from how a small shop divides security work.
 6. **Quality-attribute analysis.** Non-functional requirements were derived from usability, security, reliability, portability, and maintainability concerns.
 
+### Small-business needs represented in the design
+
+| Small-business need | Design response |
+|---|---|
+| Limited time and attention | One-screen dashboard, short forms, plain-language summaries, and a visible next action |
+| No dedicated IT team | Role-based views, built-in method guidance, and simple two-input risk scoring |
+| Customer and staff data must be handled carefully | Personal-data flag, 72-hour reminder, notification checkpoints, and a closure gate |
+| Work is shared among a few people | Owner, manager, and staff roles; named owners; activity log and incident timeline |
+| Limited budget and infrastructure | Static browser-based prototype with no server, database, or paid service required |
+| Owner needs a simple progress view | Protection score, control coverage, risk posture, and a printable management report |
+| Devices vary | Responsive layout for desktop, tablet, and phone; print-specific report layout |
+
 > **Research note:** This baseline was derived from document analysis and the small-business scenario. If the thesis gathered interviews, surveys, or expert validation, merge those findings into this matrix before final submission.
 
 ---
