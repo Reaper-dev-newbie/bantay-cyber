@@ -161,6 +161,13 @@ The reminder is a decision aid. Real obligations depend on the facts, the Data P
 
 ---
 
+## Project documents
+
+- [`docs/requirements-traceability.md`](docs/requirements-traceability.md) — functional and non-functional requirements, sources, implementation, and verification evidence
+- [`docs/evaluation-plan.md`](docs/evaluation-plan.md) — evaluation design, task scenarios, questionnaire, security/reliability checks, and acceptance criteria
+
+---
+
 ## Project structure
 
 ```
@@ -169,6 +176,9 @@ bantay-cyber/
 ├── README.md
 ├── robots.txt
 ├── sitemap.xml
+├── docs/
+│   ├── requirements-traceability.md
+│   └── evaluation-plan.md
 ├── assets/
 │   ├── favicon.svg
 │   ├── og-cover.png
