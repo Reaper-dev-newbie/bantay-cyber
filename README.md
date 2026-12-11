@@ -167,8 +167,11 @@ The reminder is a decision aid. Real obligations depend on the facts, the Data P
 bantay-cyber/
 ├── index.html
 ├── README.md
+├── robots.txt
+├── sitemap.xml
 ├── assets/
 │   ├── favicon.svg
+│   ├── og-cover.png
 │   └── fonts/
 │       ├── dm-sans-latin.woff2
 │       ├── instrument-serif-latin.woff2
